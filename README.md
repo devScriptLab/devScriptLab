@@ -32,11 +32,22 @@
 
 <p align="center"><img src="assets/divider.svg" width="100%" alt="" /></p>
 
+<h3 align="center">🛰️ Network Nodes</h3>
+
+<p align="center">
+  <a href="https://github.com/vikaskamera"><img src="https://img.shields.io/badge/MAIN-@vikaskamera-00661a?style=flat-square&logo=github&labelColor=0d1117" alt="Main GitHub profile" /></a>
+  <a href="https://github.com/devscriptlab"><img src="https://img.shields.io/badge/LAB-@devscriptlab-00661a?style=flat-square&logo=github&labelColor=0d1117" alt="Lab GitHub profile" /></a>
+</p>
+
+<p align="center"><b>Main:</b> my original profile · <b>Lab:</b> where I upload my practice projects and experiments</p>
+
+<p align="center"><img src="assets/divider.svg" width="100%" alt="" /></p>
+
 <h3 align="center">📡 System Stats</h3>
 
 <table align="center">
   <tr>
-    <td width="55%"><img width="100%" src="https://github-stats-extended.vercel.app/api?username=devScriptLab&show_icons=true&bg_color=0d1117&title_color=00ff41&text_color=c9ffd6&icon_color=00ff41&border_color=00ff41" alt="GitHub stats" /></td>
-    <td width="45%"><img width="100%" src="https://github-stats-extended.vercel.app/api/top-langs/?username=devScriptLab&layout=compact&bg_color=0d1117&title_color=00ff41&text_color=c9ffd6&icon_color=00ff41&border_color=00ff41" alt="Top languages" /></td>
+    <td width="55%"><img width="100%" src="https://github-stats-extended.vercel.app/api?username=vikaskamera&show_icons=true&bg_color=0d1117&title_color=00ff41&text_color=c9ffd6&icon_color=00ff41&border_color=00ff41" alt="GitHub stats" /></td>
+    <td width="45%"><img width="100%" src="https://github-stats-extended.vercel.app/api/top-langs/?username=vikaskamera&layout=compact&bg_color=0d1117&title_color=00ff41&text_color=c9ffd6&icon_color=00ff41&border_color=00ff41" alt="Top languages" /></td>
   </tr>
 </table>

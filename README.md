@@ -13,6 +13,12 @@
 
 <p align="center"><img src="assets/divider.svg" width="100%" alt="" /></p>
 
+<h3 align="center">🧑‍💻 About Me</h3>
+
+<p align="center"><img src="assets/about.svg" width="100%" alt="Full Stack Developer, B.Tech in CSE, volunteer Teaching Assistant at NxtWave CCBP 4.0" /></p>
+
+<p align="center"><img src="assets/divider.svg" width="100%" alt="" /></p>
+
 <h3 align="center">⚡ Arsenal</h3>
 
 <p align="center">
@@ -29,6 +35,17 @@
 <h3 align="center">🎯 Featured Mission</h3>
 
 <p align="center"><a href="https://github.com/devScriptLab/nxtwatch"><img src="assets/project.svg" width="100%" alt="Nxt Watch, a video streaming web app. Open the repository" /></a></p>
+
+<p align="center"><img src="assets/divider.svg" width="100%" alt="" /></p>
+
+<h3 align="center">🗂️ More Builds</h3>
+
+<table align="center">
+  <tr>
+    <td width="50%" align="center"><b>💼 Jobby App</b><br />A job search web app<br /><code>Frontend</code></td>
+    <td width="50%" align="center"><b>🐦 Twitter Clone Backend</b><br />Server side of a Twitter-style app<br /><code>Backend</code></td>
+  </tr>
+</table>
 
 <p align="center"><img src="assets/divider.svg" width="100%" alt="" /></p>
 
@@ -51,3 +68,11 @@
     <td width="45%"><img width="100%" src="https://github-stats-extended.vercel.app/api/top-langs/?username=vikaskamera&layout=compact&bg_color=0d1117&title_color=00ff41&text_color=c9ffd6&icon_color=00ff41&border_color=00ff41" alt="Top languages" /></td>
   </tr>
 </table>
+
+<p align="center"><img src="assets/divider.svg" width="100%" alt="" /></p>
+
+<h3 align="center">🐍 Contribution Hunt</h3>
+
+<p align="center"><img src="https://raw.githubusercontent.com/vikaskamera/vikaskamera/output/snake.svg" width="100%" alt="Snake eating my contribution graph" /></p>
+
+<p align="center"><code>&gt; Open to connecting and collaborating. Ping me on <a href="https://linkedin.com/in/vikaskamera">LinkedIn</a>_</code></p>

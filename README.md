@@ -64,8 +64,8 @@
 
 <table align="center">
   <tr>
-    <td width="55%"><img width="100%" src="https://github-stats-extended.vercel.app/api?username=vikaskamera&show_icons=true&bg_color=0d1117&title_color=00ff41&text_color=c9ffd6&icon_color=00ff41&border_color=00ff41" alt="GitHub stats" /></td>
-    <td width="45%"><img width="100%" src="https://github-stats-extended.vercel.app/api/top-langs/?username=vikaskamera&layout=compact&bg_color=0d1117&title_color=00ff41&text_color=c9ffd6&icon_color=00ff41&border_color=00ff41" alt="Top languages" /></td>
+    <td width="55%"><img width="100%" src="https://github-stats-extended.vercel.app/api?username=devScriptLab&show_icons=true&bg_color=0d1117&title_color=00ff41&text_color=c9ffd6&icon_color=00ff41&border_color=00ff41" alt="GitHub stats" /></td>
+    <td width="45%"><img width="100%" src="https://github-stats-extended.vercel.app/api/top-langs/?username=devScriptLab&layout=compact&bg_color=0d1117&title_color=00ff41&text_color=c9ffd6&icon_color=00ff41&border_color=00ff41" alt="Top languages" /></td>
   </tr>
 </table>
 
@@ -73,6 +73,6 @@
 
 <h3 align="center">🐍 Contribution Hunt</h3>
 
-<p align="center"><img src="https://raw.githubusercontent.com/vikaskamera/vikaskamera/output/snake.svg" width="100%" alt="Snake eating my contribution graph" /></p>
+<p align="center"><img src="https://raw.githubusercontent.com/devScriptLab/devScriptLab/output/snake.svg" width="100%" alt="Snake eating my contribution graph" /></p>
 
 <p align="center"><code>&gt; Open to connecting and collaborating. Ping me on <a href="https://linkedin.com/in/vikaskamera">LinkedIn</a>_</code></p>

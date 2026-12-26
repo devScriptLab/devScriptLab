@@ -1,49 +1,42 @@
+<p align="center"><img src="assets/banner.svg" width="100%" alt="Vikas Kamera, Full Stack Developer" /></p>
+
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&duration=3000&pause=1000&color=2F81F7&center=true&vCenter=true&width=600&height=60&lines=Hi%2C+I'm+Vikas+Kamera+%F0%9F%91%8B;Full+Stack+Developer;MERN+%7C+SQL+%7C+Python" alt="Hi, I'm Vikas Kamera, Full Stack Developer" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=800&color=00C853&center=true&vCenter=true&width=600&lines=Initializing+profile...;Compiling+ideas+into+code...;Access+granted.+Welcome!" alt="Initializing profile. Welcome!" />
 </p>
 
 <p align="center">
-  <b>Full Stack Developer</b> · Currently building full stack projects 🚀
+  <a href="https://linkedin.com/in/vikaskamera"><img src="https://img.shields.io/badge/LinkedIn-connect-0d1117?style=flat-square&labelColor=00661a" alt="LinkedIn" /></a>
+  <a href="https://x.com/iamvikaskamera"><img src="https://img.shields.io/badge/X-follow-0d1117?style=flat-square&logo=x&labelColor=00661a" alt="X" /></a>
 </p>
+
+<p align="center"><img src="assets/terminal.svg" width="100%" alt="Full Stack Developer using MERN, SQL and Python, building full stack projects" /></p>
+
+<p align="center"><img src="assets/divider.svg" width="100%" alt="" /></p>
+
+<h3 align="center">⚡ Arsenal</h3>
 
 <p align="center">
-  <a href="https://linkedin.com/in/vikaskamera"><img src="https://img.shields.io/badge/LinkedIn-vikaskamera-0A66C2?style=flat-square" alt="LinkedIn" /></a>
-  <a href="https://x.com/iamvikaskamera"><img src="https://img.shields.io/badge/X-@iamvikaskamera-000000?style=flat-square&logo=x&logoColor=white" alt="X" /></a>
+  <img src="https://img.shields.io/badge/MongoDB-0d1117?style=flat-square&logo=mongodb&logoColor=00ff41" alt="MongoDB" />
+  <img src="https://img.shields.io/badge/Express.js-0d1117?style=flat-square&logo=express&logoColor=00ff41" alt="Express.js" />
+  <img src="https://img.shields.io/badge/React-0d1117?style=flat-square&logo=react&logoColor=00ff41" alt="React" />
+  <img src="https://img.shields.io/badge/Node.js-0d1117?style=flat-square&logo=nodedotjs&logoColor=00ff41" alt="Node.js" />
+  <img src="https://img.shields.io/badge/SQL-0d1117?style=flat-square&logoColor=00ff41" alt="SQL" />
+  <img src="https://img.shields.io/badge/Python-0d1117?style=flat-square&logo=python&logoColor=00ff41" alt="Python" />
 </p>
 
----
+<p align="center"><img src="assets/divider.svg" width="100%" alt="" /></p>
 
-<h3 align="center">🛠️ Tech Stack</h3>
+<h3 align="center">🎯 Featured Mission</h3>
 
-<p align="center">
-  <img src="https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white" alt="MongoDB" />
-  <img src="https://img.shields.io/badge/Express.js-000000?style=flat-square&logo=express&logoColor=white" alt="Express.js" />
-  <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React" />
-  <img src="https://img.shields.io/badge/Node.js-5FA04E?style=flat-square&logo=nodedotjs&logoColor=white" alt="Node.js" />
-  <img src="https://img.shields.io/badge/SQL-4479A1?style=flat-square" alt="SQL" />
-  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
-</p>
+<p align="center"><a href="https://github.com/devScriptLab/nxtwatch"><img src="assets/project.svg" width="100%" alt="Nxt Watch, a video streaming web app. Open the repository" /></a></p>
 
----
+<p align="center"><img src="assets/divider.svg" width="100%" alt="" /></p>
 
-<h3 align="center">📌 Featured Project</h3>
-
-<p align="center">
-  <a href="https://github.com/devScriptLab/nxtwatch"><b>Nxt Watch</b></a><br />
-  A video streaming web app.
-</p>
-
----
-
-<h3 align="center">📊 GitHub Stats</h3>
+<h3 align="center">📡 System Stats</h3>
 
 <table align="center">
   <tr>
-    <td width="55%">
-      <img width="100%" src="https://github-stats-extended.vercel.app/api?username=devScriptLab&show_icons=true&theme=transparent&hide_border=true" alt="GitHub stats" />
-    </td>
-    <td width="45%">
-      <img width="100%" src="https://github-stats-extended.vercel.app/api/top-langs/?username=devScriptLab&layout=compact&theme=transparent&hide_border=true" alt="Top languages" />
-    </td>
+    <td width="55%"><img width="100%" src="https://github-stats-extended.vercel.app/api?username=devScriptLab&show_icons=true&bg_color=0d1117&title_color=00ff41&text_color=c9ffd6&icon_color=00ff41&border_color=00ff41" alt="GitHub stats" /></td>
+    <td width="45%"><img width="100%" src="https://github-stats-extended.vercel.app/api/top-langs/?username=devScriptLab&layout=compact&bg_color=0d1117&title_color=00ff41&text_color=c9ffd6&icon_color=00ff41&border_color=00ff41" alt="Top languages" /></td>
   </tr>
 </table>
